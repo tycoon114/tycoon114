@@ -1,4 +1,4 @@
-## Hi there 👋
+## 개발자 정승호 입니다!!!
 
 <!--
 **tycoon114/tycoon114** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
